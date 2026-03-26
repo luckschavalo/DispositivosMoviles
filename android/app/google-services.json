@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "515295664801",
+    "project_id": "g1-sc703-proyecto-jn-7d203",
+    "storage_bucket": "g1-sc703-proyecto-jn-7d203.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515295664801:android:d47d2f39370f2480866ee0",
+        "android_client_info": {
+          "package_name": "com.StrongGym.g1sc703proyectojn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "515295664801-2p3bu4br49gq3n24e4dl6758ff7b04ao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.StrongGym.g1sc703proyectojn",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "515295664801-rrp7fg4hc09u8f1l6c6sc447mq138ofj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQCoOjPsojEtnBCTzAq0kbJ5KvwvJ3aoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "515295664801-rrp7fg4hc09u8f1l6c6sc447mq138ofj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "515295664801-6r2qd5floslmlnm6p05riq0mn0kdgp9n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.StrongGym.g1sc703proyectojn"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515295664801:android:788446f22fd43770866ee0",
+        "android_client_info": {
+          "package_name": "com.mycompany.g1sc703proyectojn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "515295664801-8dflim35vkcdt75m0hpq7kk9eqovs2ik.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.g1sc703proyectojn",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "515295664801-rrp7fg4hc09u8f1l6c6sc447mq138ofj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQCoOjPsojEtnBCTzAq0kbJ5KvwvJ3aoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "515295664801-rrp7fg4hc09u8f1l6c6sc447mq138ofj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "515295664801-6r2qd5floslmlnm6p05riq0mn0kdgp9n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.StrongGym.g1sc703proyectojn"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,2 +1,7 @@
-# DispositivosMoviles
-grupo 1 
+# G1-SC703-Proyecto-JN
+
+A new Flutter project.
+
+## Getting Started
+
+FlutterFlow projects are built to run on the Flutter _stable_ release.
